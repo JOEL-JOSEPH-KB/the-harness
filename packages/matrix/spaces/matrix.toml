@@ -1,0 +1,41 @@
+line = "Read and reply to text messages in selected Matrix rooms"
+entry = "harness_matrix.space:main"
+
+[channel]
+name = { en = "Matrix", zh = "Matrix" }
+about = { en = "Text messages in unencrypted Matrix rooms", zh = "未加密 Matrix 房间中的文字消息" }
+serve = ["--config", "{config}"]
+
+[[channel.fields]]
+id = "homeserver"
+kind = "text"
+required = true
+label = { en = "Homeserver HTTPS URL", zh = "主服务器 HTTPS 地址" }
+
+[[channel.fields]]
+id = "user_id"
+kind = "text"
+required = true
+label = { en = "Bot user ID (@bot:example.org)", zh = "机器人用户 ID (@bot:example.org)" }
+
+[[channel.fields]]
+id = "rooms"
+kind = "text"
+required = true
+label = { en = "Allowed room IDs (comma-separated)", zh = "允许的房间 ID（逗号分隔）" }
+
+[[channel.fields]]
+id = "token"
+kind = "secret"
+env = "MATRIX_ACCESS_TOKEN"
+required = true
+label = { en = "Access token", zh = "访问令牌" }
+
+[channel.login]
+text = { en = "Join the rooms with the bot account before connecting.", zh = "连接前请使用机器人账号加入房间。" }
+online = "matrix.online"
+
+[channel.messages]
+event = "matrix.message"
+reply = "matrix.reply"
+send = "matrix.send"

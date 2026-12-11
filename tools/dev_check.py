@@ -36,6 +36,7 @@ CLEAN_PACKAGES: tuple[str, ...] = (
     "feishu",
     "github",
     "local-models",
+    "matrix",
     "mcp-example",
     "mcp-server",
     "perception",

@@ -1,0 +1,6 @@
+[package]
+name = "matrix"
+version = "0.1.0"
+summary = "A Matrix channel for allowlisted rooms using the Client-Server API"
+harness = ">=0.91.2,<2"
+license = "MIT"

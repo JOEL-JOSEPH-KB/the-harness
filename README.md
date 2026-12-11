@@ -146,6 +146,7 @@ Capabilities outside the lightweight core ship as packages that install automati
 | [feishu](https://harness.lmms-lab.com/packages/feishu/) | A Feishu / Lark bot channel with WebSocket events, owner binding, pairing and group policies |
 | [github](https://harness.lmms-lab.com/packages/github/) | GitHub notifications as a space: review requests, mentions and CI as events, read and answered through the gh command line |
 | [local-models](https://harness.lmms-lab.com/packages/local-models/) | Models on your own GPUs: where services run (deploys), their weights and servers, Qwen3-VL |
+| [matrix](https://harness.lmms-lab.com/packages/matrix/) | A Matrix channel for allowlisted rooms using the Client-Server API |
 | [mcp-server](https://harness.lmms-lab.com/packages/mcp-server/) | The Harness as an MCP server (harness mcp), for apps, editors and agents that are MCP clients |
 | [perception](https://harness.lmms-lab.com/packages/perception/) | See: segmentation, pointing, scenes, generic vision and vision-language models |
 | [qq](https://harness.lmms-lab.com/packages/qq/) | A QQ account as a space: its groups and private chats over OneBot 11, through the Agent Space Protocol |
